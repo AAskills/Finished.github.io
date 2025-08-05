@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brilliant Footsteps Int'l School</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .banner {
+      text-align: center;
+      background-color: #f5f5f5;
+      padding: 20px;
+    }
+    .banner img {
+      width: 90%;
+      max-width: 600px;
+      height: auto;
+    }
+    .banner h2 {
+      margin: 10px 0;
+    }
+    .banner a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: red;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+  </style>
+</head>
+<body>
+    <script>
+  function sendToWhatsApp() {
+    var name = document.getElementById("name").value;
+    var state = document.getElementById("state").value;
+    var email = document.getElementById("email").value;
+    var message = document.getElementById("message").value;
+
+    var phoneNumber = "2349066851341"; // ← Saka WhatsApp number naka a nan
+
+    var fullMessage = `Full Name: ${name}%0AState: ${state}%0AEmail: ${email}%0AMessage: ${message}`;
+
+    var url = "https://wa.me/" + phoneNumber + "?text=" + fullMessage;
+
+    window.open(url, "_blank");
+  }
+</script>
+
+    <div class="logo-section" style="text-align: center; margin-top: 10px;">
+  <img src="logo.jpg" alt="Brilliant Footsteps Logo" style="width: 250px;">
+  <p style="font-size: 20px; font-style: italic; color: gray;">Building Brighter Paths for Future Leaders</p>
+</div>
+
+
+  <!-- Banner Section for Brilliant -->
+  <section class="banner">
+    <img src="brilliant1.jpg" alt="Brilliant Banner">
+    <h2>Brilliant Footsteps Int'l School</h2>
+    <p>A leading school in Sokoto offering excellent and value-based education.</p>
+    <a href="brilliant/brilliant.html">Read More</a>
+    
+  </section>
+  <section id="student" style="text-align: center; padding: 40px; background-color: #f5f5f5;">
+  <img src="student1.jpg" alt="Students Banner" width="100%" style="max-width: 800px;">
+  <h2>Our Vibrant Students</h2>
+  <p>
+    Meet our vibrant and disciplined students who reflect the academic and moral excellence of Brilliant Footsteps Int’l School. 
+    Each student is nurtured to become a leader of tomorrow.
+  </p>
+  <a href="student/student.html">
+      <button style="padding: 10px 20px; background-color: red; color: white; border: none; border-radius: 5px;">Read More</button>
+
+  </a>
+  
+</section>
+
+<section style="text-align: center; padding: 20px;">
+  <h2>Students' Digital Skills Showcase</h2>
+  <video width="90%" controls poster="cover1.jpg">
+    <source src="video1.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p>This video shows the digital creativity of our students in Brilliant Footsteps Int'l School.</p>
+</section>
+
+<section style="text-align: center; padding: 20px;">
+    
+  <h2>Honoring Prof. Isa Ali Pantami</h2>
+  <img src="fantami.jpg" width="300" height ="200"alt="">
+  <video width="90%" controls poster="cover2.jpg">
+    <source src="video2.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <p>A young student appreciating the efforts of Prof. Pantami in promoting tech education across Nigeria.</p>
+</section>
+
+<div style="max-width: 500px; margin: auto; padding: 20px;">
+  <h2>Contact Us</h2>
+  <form id="contactForm" onsubmit="sendToWhatsApp(); return false;">
+    
+    <label for="name">Full Name</label><br>
+    <input type="text" id="name" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label for="state">State</label><br>
+    <input type="text" id="state" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label for="email">Email</label><br>
+    <input type="email" id="email" required style="width: 100%; padding: 10px;"><br><br>
+
+    <label for="message">Message</label><br>
+    <textarea id="message" required rows="4" style="width: 100%; padding: 10px;"></textarea><br><br>
+
+    <button type="submit" style="padding: 10px 20px; background-color: green; color: white; border: none;">Send via WhatsApp</button>
+
+  </form>
+</div>
+
+<div style="text-align: center; margin-top: 30px;">
+ 
+  <a href="https://wa.me/2349066851341" target="_blank" title="WhatsApp">
+    <img src="wicon.jpg" alt="WhatsApp" style="width: 90px; margin: 0 10px;">
+  </a>
+
+
+  <a href="https://youtube.com/@ayubaabdullahi-tx4dp?si=f0z5LTT79o5PiyrZ" target="_blank" title="YouTube">
+    <img src="yicon.jpg" alt="YouTube" style="width: 100px;</p> margin: 0 10px;">
+   
+  </a>
+
+ 
+  <a href="https://www.facebook.com/profile.php?id=61574883369680" target="_blank" title="Facebook">
+    <img src="ficon.jpg" alt="Facebook" style="width: 90px; margin: 0 10px;">
+  </a>
+  
+  <footer>ayuba digital skills</footer>
+  </p> </p>
+</div>
+
+
+
+
+</body>
+</html>
